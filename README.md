@@ -1,16 +1,34 @@
-## Hi there 👋
+# Yo, I'm CosmicVortex68 🌌
 
-<!--
-**CosmicVortex68/CosmicVortex68** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Security engineer who loves digital art
 
-Here are some ideas to get you started:
+> Sup! Thinking about type systems | HTML & CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** Python & pandas, Perl, TypeScript & React, Zig, Julia
+
+### Quick intro
+
+- 📍 Based in Princeton, NJ, USA
+- 🔭 Currently building an open-source library
+- 🎯 Interested in distributed systems and CSS
+- 🌱 Learning French and Romanian
+
+### Languages
+
+- Native Greek, fluent Spanish
+
+### These days
+
+- 📚 Learning Rust and Perl
+- 🔨 Building a static site generator
+
+### Curious about
+
+- distributed systems
+- CSS
+
+_Always happy to talk shop._
+
+---
+
+_Make it work, make it right, make it fast. — Kent Beck_
